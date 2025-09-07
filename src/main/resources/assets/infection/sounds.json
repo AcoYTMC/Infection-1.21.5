@@ -1,0 +1,26 @@
+{
+     "item.glorious.block": {
+          "sounds": [
+               "block/sculk_catalyst/place1",
+               "block/sculk_catalyst/place2",
+               "block/sculk_catalyst/place3",
+               "block/sculk_catalyst/place4",
+               "block/sculk_catalyst/place5"
+          ]
+     },
+
+     "item.glorious.break": {
+          "sounds": [
+               "block/sculk_catalyst/break1",
+               "block/sculk_catalyst/break2",
+               "block/sculk_catalyst/break3",
+               "block/sculk_catalyst/break4",
+               "block/sculk_catalyst/break5",
+               "block/sculk_catalyst/break6",
+               "block/sculk_catalyst/break7",
+               "block/sculk_catalyst/break8",
+               "block/sculk_catalyst/break9",
+               "block/sculk_catalyst/break10"
+          ]
+     }
+}

@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "infection",
+	"version": "${version}",
+	"name": "Infection",
+	"description": "GLORIOUS DEATH! /ref",
+	"authors": [
+		"AcoYT"
+	],
+     "contributors": [
+          "Quayru"
+     ],
+	"license": "ARR",
+	"icon": "assets/infection/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.acoyt.infection.Infection"
+		]
+	},
+	"mixins": [
+		"infection.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.21.5",
+		"java": ">=21",
+		"fabric-api": "*",
+          "acornlib": "*"
+	}
+}
