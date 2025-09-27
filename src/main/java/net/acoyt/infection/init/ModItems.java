@@ -1,7 +1,7 @@
 package net.acoyt.infection.init;
 
-import net.acoyt.acornlib.component.SweepParticleComponent;
-import net.acoyt.acornlib.init.AcornComponents;
+import net.acoyt.acornlib.impl.component.SweepParticleComponent;
+import net.acoyt.acornlib.impl.index.AcornComponents;
 import net.acoyt.infection.Infection;
 import net.acoyt.infection.item.GloriousEvolutionItem;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
@@ -19,7 +19,7 @@ import java.util.List;
 import java.util.Optional;
 import java.util.function.Function;
 
-import static net.acoyt.acornlib.util.ItemUtils.modifyItemNameColor;
+import static net.acoyt.acornlib.api.util.ItemUtils.modifyItemNameColor;
 
 public interface ModItems {
     Item GLORIOUS_EVOLUTION = create(
